@@ -6,6 +6,14 @@ This Android application demonstrates core Android development concepts through 
 
 The project was developed to demonstrate understanding of Android components including Activities, Intents, Services, Broadcast Receivers, Data Storage, Networking, Layouts, UI elements, and application design principles.
 
+## Screenshots
+
+### Main Screen (Conversion)
+![Main Screen](screenshots/MainScreen.png)
+
+### Second Screen (Sharing)
+![Result Screen](screenshots/SecondScreen.png)
+
 ---
 ## Features
 
